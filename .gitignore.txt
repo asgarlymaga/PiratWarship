@@ -1,0 +1,31 @@
+# Unity-nin özünün yaratdığı qovluqlar
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE faylları (Unity bunları özü yenidən yaradır)
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+
+# Build nəticələri
+*.apk
+*.aab
+*.unitypackage
+
+# Sistem faylları
+.DS_Store
+Thumbs.db
