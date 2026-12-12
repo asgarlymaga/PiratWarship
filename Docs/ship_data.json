@@ -1,0 +1,1772 @@
+{
+  "meta": {
+    "pixelsPerGameUnit": 4,
+    "orientation": "Burun +X istiqamətinə (sağa) baxır",
+    "pivot": "Gəmi layer-lərinin hamısında pivot şəklin mərkəzidir (0.5, 0.5)",
+    "generated": "2026-12-11"
+  },
+  "guns": {
+    "light": {
+      "n": "Yüngül top",
+      "sub": "6 funt",
+      "dmg": 8,
+      "spd": 470,
+      "life": 0.7,
+      "reload": 1.6,
+      "w": 1,
+      "cost": 60,
+      "len": 7,
+      "wid": 3.6,
+      "col": "#3a3632",
+      "br": 3
+    },
+    "long": {
+      "n": "Uzun top",
+      "sub": "18 funt",
+      "dmg": 14,
+      "spd": 540,
+      "life": 1.05,
+      "reload": 2.6,
+      "w": 2.6,
+      "cost": 140,
+      "len": 12,
+      "wid": 4.4,
+      "col": "#1b1b1b",
+      "br": 3.4
+    },
+    "carr": {
+      "n": "Karronada",
+      "sub": "32 funt",
+      "dmg": 24,
+      "spd": 380,
+      "life": 0.55,
+      "reload": 2.2,
+      "w": 1.2,
+      "cost": 120,
+      "len": 6,
+      "wid": 6.8,
+      "col": "#4d3b2c",
+      "br": 4.6
+    },
+    "greek": {
+      "n": "Yunan odu",
+      "sub": "sifon, yalnız burun",
+      "w": 2,
+      "cost": 900
+    }
+  },
+  "armor": {
+    "wood": {
+      "n": "Palıd taxta",
+      "d": "Standart taxta gövdə.",
+      "w": 0,
+      "cost": 0,
+      "hp": 1,
+      "spd": 1
+    },
+    "copper": {
+      "n": "Mis örtük",
+      "d": "Sualtı hissə mis lövhələrlə örtülür: gövdə təmiz qalır, +8% sürət.",
+      "w": 1.5,
+      "cost": 300,
+      "hp": 1.05,
+      "spd": 1.08
+    },
+    "iron": {
+      "n": "Dəmir zireh",
+      "d": "+70% HP, amma çox ağırdır. Buxar dövrünə keçidin ilk addımı.",
+      "w": 9,
+      "cost": 1200,
+      "hp": 1.7,
+      "spd": 1
+    }
+  },
+  "rig": {
+    "square": {
+      "n": "Kvadrat",
+      "d": "Arxadan küləkdə ən sürətli, küləyə qarşı zəif.",
+      "base": 0.28,
+      "range": 0.8,
+      "turn": 0.95,
+      "cost": 0
+    },
+    "mixed": {
+      "n": "Qarışıq",
+      "d": "Ön mast kvadrat, qalanları uzununa: balanslı.",
+      "base": 0.45,
+      "range": 0.58,
+      "turn": 1.03,
+      "cost": 150
+    },
+    "fore": {
+      "n": "Uzununa",
+      "d": "Küləyə qarşı yaxşı gedir, tez dönür, amma sürət tavanı aşağıdır.",
+      "base": 0.6,
+      "range": 0.33,
+      "turn": 1.15,
+      "cost": 150
+    }
+  },
+  "sailArea": [
+    {
+      "n": "Kiçik",
+      "d": "Yüngül, çevik, amma yavaş.",
+      "spd": 0.85,
+      "turn": 1.1,
+      "w": 1,
+      "cost": 0,
+      "sc": 0.85
+    },
+    {
+      "n": "Normal",
+      "d": "Balanslı yelkən sahəsi.",
+      "spd": 1,
+      "turn": 1,
+      "w": 2,
+      "cost": 0,
+      "sc": 1
+    },
+    {
+      "n": "Böyük",
+      "d": "+14% sürət, amma dönmə zəifləyir.",
+      "spd": 1.14,
+      "turn": 0.92,
+      "w": 3,
+      "cost": 150,
+      "sc": 1.15
+    }
+  ],
+  "crew": [
+    {
+      "n": "Az",
+      "d": "Reload 25% yavaş.",
+      "reload": 1.25,
+      "w": 0,
+      "cost": 0,
+      "dots": 3
+    },
+    {
+      "n": "Normal",
+      "d": "Standart heyət.",
+      "reload": 1,
+      "w": 1.5,
+      "cost": 0,
+      "dots": 5
+    },
+    {
+      "n": "Çox",
+      "d": "Reload 20% sürətli, amma ağır.",
+      "reload": 0.8,
+      "w": 3,
+      "cost": 300,
+      "dots": 8
+    }
+  ],
+  "rudder": {
+    "std": {
+      "n": "Standart",
+      "d": "Adi sükan.",
+      "turn": 1,
+      "w": 0,
+      "cost": 0
+    },
+    "big": {
+      "n": "Böyük",
+      "d": "+20% dönmə.",
+      "turn": 1.2,
+      "w": 1,
+      "cost": 150
+    }
+  },
+  "marines": [
+    {
+      "n": "Yoxdur",
+      "d": "Gəmidə tüfəngçi yoxdur.",
+      "count": 0,
+      "w": 0,
+      "cost": 0
+    },
+    {
+      "n": "6 tüfəngçi",
+      "d": "Gəmilər çox yaxınlaşanda öz-özünə sərbəst atəş açırlar.",
+      "count": 6,
+      "w": 1.2,
+      "cost": 180
+    },
+    {
+      "n": "12 tüfəngçi",
+      "d": "İki dəfə çox tüfəng: yaxın döyüşdə ciddi zərər.",
+      "count": 12,
+      "w": 2.4,
+      "cost": 340
+    }
+  ],
+  "musket": {
+    "range": 150,
+    "dmg": 2,
+    "spd": 720,
+    "spread": 0.09,
+    "cdMin": 2.2,
+    "cdMax": 3.8
+  },
+  "oars": {
+    "w": 3,
+    "cost": 250,
+    "thrust": 32
+  },
+  "ram": {
+    "w": 3,
+    "cost": 400
+  },
+  "mast": {
+    "weight": 2.5,
+    "cost": 200
+  },
+  "ships": [
+    {
+      "id": "sloop",
+      "name": "Sloop \"Qaranquş\"",
+      "desc": "Kiçik və çox sürətli, tez dönür. Avar qoymaq olur.",
+      "L": 72,
+      "W": 22,
+      "maxMasts": 1,
+      "bow": 1,
+      "stern": 1,
+      "side": 4,
+      "cap": 18,
+      "hp": 70,
+      "spd": 180,
+      "turn": 1.35,
+      "rig": "fore",
+      "hull": "#7a4a26",
+      "deck": "#b0804f",
+      "sail": "#f3ead6",
+      "edge": "#c9bb98",
+      "flag": "#111",
+      "imageSizePx": {
+        "w": 528,
+        "h": 296
+      },
+      "slots": {
+        "port": [
+          {
+            "x": -17.82,
+            "y": -10,
+            "px": 193,
+            "py": 108,
+            "rotationDeg": -90
+          },
+          {
+            "x": -5.94,
+            "y": -10,
+            "px": 240,
+            "py": 108,
+            "rotationDeg": -90
+          },
+          {
+            "x": 5.94,
+            "y": -10,
+            "px": 288,
+            "py": 108,
+            "rotationDeg": -90
+          },
+          {
+            "x": 17.82,
+            "y": -10,
+            "px": 335,
+            "py": 108,
+            "rotationDeg": -90
+          }
+        ],
+        "star": [
+          {
+            "x": -17.82,
+            "y": 10,
+            "px": 193,
+            "py": 188,
+            "rotationDeg": 90
+          },
+          {
+            "x": -5.94,
+            "y": 10,
+            "px": 240,
+            "py": 188,
+            "rotationDeg": 90
+          },
+          {
+            "x": 5.94,
+            "y": 10,
+            "px": 288,
+            "py": 188,
+            "rotationDeg": 90
+          },
+          {
+            "x": 17.82,
+            "y": 10,
+            "px": 335,
+            "py": 188,
+            "rotationDeg": 90
+          }
+        ],
+        "bow": [
+          {
+            "x": 33,
+            "y": 0,
+            "px": 396,
+            "py": 148,
+            "rotationDeg": 0
+          }
+        ],
+        "stern": [
+          {
+            "x": -33,
+            "y": 0,
+            "px": 132,
+            "py": 148,
+            "rotationDeg": 180
+          }
+        ]
+      },
+      "marinePositions": {
+        "6": [
+          {
+            "x": -14.4,
+            "y": -6
+          },
+          {
+            "x": -14.4,
+            "y": 6
+          },
+          {
+            "x": 0,
+            "y": -6
+          },
+          {
+            "x": 0,
+            "y": 6
+          },
+          {
+            "x": 14.4,
+            "y": -6
+          },
+          {
+            "x": 14.4,
+            "y": 6
+          }
+        ],
+        "12": [
+          {
+            "x": -18,
+            "y": -6
+          },
+          {
+            "x": -18,
+            "y": 6
+          },
+          {
+            "x": -10.8,
+            "y": -6
+          },
+          {
+            "x": -10.8,
+            "y": 6
+          },
+          {
+            "x": -3.6,
+            "y": -6
+          },
+          {
+            "x": -3.6,
+            "y": 6
+          },
+          {
+            "x": 3.6,
+            "y": -6
+          },
+          {
+            "x": 3.6,
+            "y": 6
+          },
+          {
+            "x": 10.8,
+            "y": -6
+          },
+          {
+            "x": 10.8,
+            "y": 6
+          },
+          {
+            "x": 18,
+            "y": -6
+          },
+          {
+            "x": 18,
+            "y": 6
+          }
+        ]
+      },
+      "mastX": {
+        "1": [
+          3.6
+        ]
+      },
+      "defaultConfig": {
+        "bow": [
+          null
+        ],
+        "stern": [
+          null
+        ],
+        "port": [
+          "light",
+          "light",
+          "light",
+          "light"
+        ],
+        "star": [
+          "light",
+          "light",
+          "light",
+          "light"
+        ],
+        "armor": "wood",
+        "rig": "fore",
+        "sail": 1,
+        "masts": 1,
+        "rudder": "std",
+        "oars": false,
+        "ram": false,
+        "crew": 1,
+        "marines": 0
+      }
+    },
+    {
+      "id": "brigantine",
+      "name": "Brigantine \"Xəzər\"",
+      "desc": "Balanslı gəmi, avar qoymaq olur.",
+      "L": 90,
+      "W": 28,
+      "maxMasts": 2,
+      "bow": 2,
+      "stern": 2,
+      "side": 6,
+      "cap": 30,
+      "hp": 100,
+      "spd": 155,
+      "turn": 1.05,
+      "rig": "mixed",
+      "hull": "#5a3519",
+      "deck": "#9a6a3e",
+      "sail": "#efe2c4",
+      "edge": "#c2b28c",
+      "flag": "#111",
+      "imageSizePx": {
+        "w": 600,
+        "h": 329
+      },
+      "slots": {
+        "port": [
+          {
+            "x": -24.75,
+            "y": -13,
+            "px": 201,
+            "py": 113,
+            "rotationDeg": -90
+          },
+          {
+            "x": -14.85,
+            "y": -13,
+            "px": 241,
+            "py": 113,
+            "rotationDeg": -90
+          },
+          {
+            "x": -4.95,
+            "y": -13,
+            "px": 280,
+            "py": 113,
+            "rotationDeg": -90
+          },
+          {
+            "x": 4.95,
+            "y": -13,
+            "px": 320,
+            "py": 113,
+            "rotationDeg": -90
+          },
+          {
+            "x": 14.85,
+            "y": -13,
+            "px": 359,
+            "py": 113,
+            "rotationDeg": -90
+          },
+          {
+            "x": 24.75,
+            "y": -13,
+            "px": 399,
+            "py": 113,
+            "rotationDeg": -90
+          }
+        ],
+        "star": [
+          {
+            "x": -24.75,
+            "y": 13,
+            "px": 201,
+            "py": 217,
+            "rotationDeg": 90
+          },
+          {
+            "x": -14.85,
+            "y": 13,
+            "px": 241,
+            "py": 217,
+            "rotationDeg": 90
+          },
+          {
+            "x": -4.95,
+            "y": 13,
+            "px": 280,
+            "py": 217,
+            "rotationDeg": 90
+          },
+          {
+            "x": 4.95,
+            "y": 13,
+            "px": 320,
+            "py": 217,
+            "rotationDeg": 90
+          },
+          {
+            "x": 14.85,
+            "y": 13,
+            "px": 359,
+            "py": 217,
+            "rotationDeg": 90
+          },
+          {
+            "x": 24.75,
+            "y": 13,
+            "px": 399,
+            "py": 217,
+            "rotationDeg": 90
+          }
+        ],
+        "bow": [
+          {
+            "x": 42,
+            "y": -3.5,
+            "px": 468,
+            "py": 151,
+            "rotationDeg": 0
+          },
+          {
+            "x": 42,
+            "y": 3.5,
+            "px": 468,
+            "py": 179,
+            "rotationDeg": 0
+          }
+        ],
+        "stern": [
+          {
+            "x": -42,
+            "y": -3.5,
+            "px": 132,
+            "py": 151,
+            "rotationDeg": 180
+          },
+          {
+            "x": -42,
+            "y": 3.5,
+            "px": 132,
+            "py": 179,
+            "rotationDeg": 180
+          }
+        ]
+      },
+      "marinePositions": {
+        "6": [
+          {
+            "x": -18,
+            "y": -9
+          },
+          {
+            "x": -18,
+            "y": 9
+          },
+          {
+            "x": 0,
+            "y": -9
+          },
+          {
+            "x": 0,
+            "y": 9
+          },
+          {
+            "x": 18,
+            "y": -9
+          },
+          {
+            "x": 18,
+            "y": 9
+          }
+        ],
+        "12": [
+          {
+            "x": -22.5,
+            "y": -9
+          },
+          {
+            "x": -22.5,
+            "y": 9
+          },
+          {
+            "x": -13.5,
+            "y": -9
+          },
+          {
+            "x": -13.5,
+            "y": 9
+          },
+          {
+            "x": -4.5,
+            "y": -9
+          },
+          {
+            "x": -4.5,
+            "y": 9
+          },
+          {
+            "x": 4.5,
+            "y": -9
+          },
+          {
+            "x": 4.5,
+            "y": 9
+          },
+          {
+            "x": 13.5,
+            "y": -9
+          },
+          {
+            "x": 13.5,
+            "y": 9
+          },
+          {
+            "x": 22.5,
+            "y": -9
+          },
+          {
+            "x": 22.5,
+            "y": 9
+          }
+        ]
+      },
+      "mastX": {
+        "1": [
+          4.5
+        ],
+        "2": [
+          18,
+          -10.8
+        ]
+      },
+      "defaultConfig": {
+        "bow": [
+          null,
+          null
+        ],
+        "stern": [
+          null,
+          null
+        ],
+        "port": [
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light"
+        ],
+        "star": [
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light"
+        ],
+        "armor": "wood",
+        "rig": "mixed",
+        "sail": 1,
+        "masts": 2,
+        "rudder": "std",
+        "oars": false,
+        "ram": false,
+        "crew": 1,
+        "marines": 0
+      }
+    },
+    {
+      "id": "queen_annes_revenge",
+      "name": "Queen Anne's Revenge",
+      "desc": "Qarasaqqalın 1717-ci ildəki real flaqmanı. Ağır frigat.",
+      "L": 112,
+      "W": 34,
+      "maxMasts": 3,
+      "bow": 2,
+      "stern": 2,
+      "side": 10,
+      "cap": 48,
+      "hp": 150,
+      "spd": 128,
+      "turn": 0.8,
+      "rig": "square",
+      "hull": "#2b1c12",
+      "deck": "#5e4128",
+      "sail": "#6b5a48",
+      "edge": "#3d3226",
+      "flag": "#111",
+      "cabin": "#3a2616",
+      "imageSizePx": {
+        "w": 688,
+        "h": 363
+      },
+      "slots": {
+        "port": [
+          {
+            "x": -33.26,
+            "y": -16,
+            "px": 211,
+            "py": 118,
+            "rotationDeg": -90
+          },
+          {
+            "x": -25.87,
+            "y": -16,
+            "px": 241,
+            "py": 118,
+            "rotationDeg": -90
+          },
+          {
+            "x": -18.48,
+            "y": -16,
+            "px": 270,
+            "py": 118,
+            "rotationDeg": -90
+          },
+          {
+            "x": -11.09,
+            "y": -16,
+            "px": 300,
+            "py": 118,
+            "rotationDeg": -90
+          },
+          {
+            "x": -3.7,
+            "y": -16,
+            "px": 329,
+            "py": 118,
+            "rotationDeg": -90
+          },
+          {
+            "x": 3.7,
+            "y": -16,
+            "px": 359,
+            "py": 118,
+            "rotationDeg": -90
+          },
+          {
+            "x": 11.09,
+            "y": -16,
+            "px": 388,
+            "py": 118,
+            "rotationDeg": -90
+          },
+          {
+            "x": 18.48,
+            "y": -16,
+            "px": 418,
+            "py": 118,
+            "rotationDeg": -90
+          },
+          {
+            "x": 25.87,
+            "y": -16,
+            "px": 447,
+            "py": 118,
+            "rotationDeg": -90
+          },
+          {
+            "x": 33.26,
+            "y": -16,
+            "px": 477,
+            "py": 118,
+            "rotationDeg": -90
+          }
+        ],
+        "star": [
+          {
+            "x": -33.26,
+            "y": 16,
+            "px": 211,
+            "py": 246,
+            "rotationDeg": 90
+          },
+          {
+            "x": -25.87,
+            "y": 16,
+            "px": 241,
+            "py": 246,
+            "rotationDeg": 90
+          },
+          {
+            "x": -18.48,
+            "y": 16,
+            "px": 270,
+            "py": 246,
+            "rotationDeg": 90
+          },
+          {
+            "x": -11.09,
+            "y": 16,
+            "px": 300,
+            "py": 246,
+            "rotationDeg": 90
+          },
+          {
+            "x": -3.7,
+            "y": 16,
+            "px": 329,
+            "py": 246,
+            "rotationDeg": 90
+          },
+          {
+            "x": 3.7,
+            "y": 16,
+            "px": 359,
+            "py": 246,
+            "rotationDeg": 90
+          },
+          {
+            "x": 11.09,
+            "y": 16,
+            "px": 388,
+            "py": 246,
+            "rotationDeg": 90
+          },
+          {
+            "x": 18.48,
+            "y": 16,
+            "px": 418,
+            "py": 246,
+            "rotationDeg": 90
+          },
+          {
+            "x": 25.87,
+            "y": 16,
+            "px": 447,
+            "py": 246,
+            "rotationDeg": 90
+          },
+          {
+            "x": 33.26,
+            "y": 16,
+            "px": 477,
+            "py": 246,
+            "rotationDeg": 90
+          }
+        ],
+        "bow": [
+          {
+            "x": 53,
+            "y": -3.5,
+            "px": 556,
+            "py": 168,
+            "rotationDeg": 0
+          },
+          {
+            "x": 53,
+            "y": 3.5,
+            "px": 556,
+            "py": 196,
+            "rotationDeg": 0
+          }
+        ],
+        "stern": [
+          {
+            "x": -53,
+            "y": -3.5,
+            "px": 132,
+            "py": 168,
+            "rotationDeg": 180
+          },
+          {
+            "x": -53,
+            "y": 3.5,
+            "px": 132,
+            "py": 196,
+            "rotationDeg": 180
+          }
+        ]
+      },
+      "marinePositions": {
+        "6": [
+          {
+            "x": -22.4,
+            "y": -12
+          },
+          {
+            "x": -22.4,
+            "y": 12
+          },
+          {
+            "x": 0,
+            "y": -12
+          },
+          {
+            "x": 0,
+            "y": 12
+          },
+          {
+            "x": 22.4,
+            "y": -12
+          },
+          {
+            "x": 22.4,
+            "y": 12
+          }
+        ],
+        "12": [
+          {
+            "x": -28,
+            "y": -12
+          },
+          {
+            "x": -28,
+            "y": 12
+          },
+          {
+            "x": -16.8,
+            "y": -12
+          },
+          {
+            "x": -16.8,
+            "y": 12
+          },
+          {
+            "x": -5.6,
+            "y": -12
+          },
+          {
+            "x": -5.6,
+            "y": 12
+          },
+          {
+            "x": 5.6,
+            "y": -12
+          },
+          {
+            "x": 5.6,
+            "y": 12
+          },
+          {
+            "x": 16.8,
+            "y": -12
+          },
+          {
+            "x": 16.8,
+            "y": 12
+          },
+          {
+            "x": 28,
+            "y": -12
+          },
+          {
+            "x": 28,
+            "y": 12
+          }
+        ]
+      },
+      "mastX": {
+        "1": [
+          5.6
+        ],
+        "2": [
+          22.4,
+          -13.44
+        ],
+        "3": [
+          29.12,
+          0,
+          -24.64
+        ]
+      },
+      "defaultConfig": {
+        "bow": [
+          null,
+          null
+        ],
+        "stern": [
+          null,
+          null
+        ],
+        "port": [
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light"
+        ],
+        "star": [
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light"
+        ],
+        "armor": "wood",
+        "rig": "square",
+        "sail": 1,
+        "masts": 3,
+        "rudder": "std",
+        "oars": false,
+        "ram": false,
+        "crew": 1,
+        "marines": 0
+      }
+    },
+    {
+      "id": "flying_dutchman",
+      "name": "Flying Dutchman",
+      "desc": "Folklordakı xəyal gəmisi. Gövdəsi özünü bərpa edir.",
+      "L": 104,
+      "W": 32,
+      "maxMasts": 3,
+      "bow": 2,
+      "stern": 2,
+      "side": 8,
+      "cap": 40,
+      "hp": 120,
+      "spd": 142,
+      "turn": 0.95,
+      "rig": "square",
+      "hull": "#1f3a36",
+      "deck": "#36594f",
+      "sail": "#a8dcc0",
+      "edge": "#5f9e86",
+      "flag": "#0d2622",
+      "ghost": true,
+      "regen": 3,
+      "cabin": "#24453f",
+      "imageSizePx": {
+        "w": 656,
+        "h": 352
+      },
+      "slots": {
+        "port": [
+          {
+            "x": -30.03,
+            "y": -15,
+            "px": 208,
+            "py": 116,
+            "rotationDeg": -90
+          },
+          {
+            "x": -21.45,
+            "y": -15,
+            "px": 242,
+            "py": 116,
+            "rotationDeg": -90
+          },
+          {
+            "x": -12.87,
+            "y": -15,
+            "px": 277,
+            "py": 116,
+            "rotationDeg": -90
+          },
+          {
+            "x": -4.29,
+            "y": -15,
+            "px": 311,
+            "py": 116,
+            "rotationDeg": -90
+          },
+          {
+            "x": 4.29,
+            "y": -15,
+            "px": 345,
+            "py": 116,
+            "rotationDeg": -90
+          },
+          {
+            "x": 12.87,
+            "y": -15,
+            "px": 379,
+            "py": 116,
+            "rotationDeg": -90
+          },
+          {
+            "x": 21.45,
+            "y": -15,
+            "px": 414,
+            "py": 116,
+            "rotationDeg": -90
+          },
+          {
+            "x": 30.03,
+            "y": -15,
+            "px": 448,
+            "py": 116,
+            "rotationDeg": -90
+          }
+        ],
+        "star": [
+          {
+            "x": -30.03,
+            "y": 15,
+            "px": 208,
+            "py": 236,
+            "rotationDeg": 90
+          },
+          {
+            "x": -21.45,
+            "y": 15,
+            "px": 242,
+            "py": 236,
+            "rotationDeg": 90
+          },
+          {
+            "x": -12.87,
+            "y": 15,
+            "px": 277,
+            "py": 236,
+            "rotationDeg": 90
+          },
+          {
+            "x": -4.29,
+            "y": 15,
+            "px": 311,
+            "py": 236,
+            "rotationDeg": 90
+          },
+          {
+            "x": 4.29,
+            "y": 15,
+            "px": 345,
+            "py": 236,
+            "rotationDeg": 90
+          },
+          {
+            "x": 12.87,
+            "y": 15,
+            "px": 379,
+            "py": 236,
+            "rotationDeg": 90
+          },
+          {
+            "x": 21.45,
+            "y": 15,
+            "px": 414,
+            "py": 236,
+            "rotationDeg": 90
+          },
+          {
+            "x": 30.03,
+            "y": 15,
+            "px": 448,
+            "py": 236,
+            "rotationDeg": 90
+          }
+        ],
+        "bow": [
+          {
+            "x": 49,
+            "y": -3.5,
+            "px": 524,
+            "py": 162,
+            "rotationDeg": 0
+          },
+          {
+            "x": 49,
+            "y": 3.5,
+            "px": 524,
+            "py": 190,
+            "rotationDeg": 0
+          }
+        ],
+        "stern": [
+          {
+            "x": -49,
+            "y": -3.5,
+            "px": 132,
+            "py": 162,
+            "rotationDeg": 180
+          },
+          {
+            "x": -49,
+            "y": 3.5,
+            "px": 132,
+            "py": 190,
+            "rotationDeg": 180
+          }
+        ]
+      },
+      "marinePositions": {
+        "6": [
+          {
+            "x": -20.8,
+            "y": -11
+          },
+          {
+            "x": -20.8,
+            "y": 11
+          },
+          {
+            "x": 0,
+            "y": -11
+          },
+          {
+            "x": 0,
+            "y": 11
+          },
+          {
+            "x": 20.8,
+            "y": -11
+          },
+          {
+            "x": 20.8,
+            "y": 11
+          }
+        ],
+        "12": [
+          {
+            "x": -26,
+            "y": -11
+          },
+          {
+            "x": -26,
+            "y": 11
+          },
+          {
+            "x": -15.6,
+            "y": -11
+          },
+          {
+            "x": -15.6,
+            "y": 11
+          },
+          {
+            "x": -5.2,
+            "y": -11
+          },
+          {
+            "x": -5.2,
+            "y": 11
+          },
+          {
+            "x": 5.2,
+            "y": -11
+          },
+          {
+            "x": 5.2,
+            "y": 11
+          },
+          {
+            "x": 15.6,
+            "y": -11
+          },
+          {
+            "x": 15.6,
+            "y": 11
+          },
+          {
+            "x": 26,
+            "y": -11
+          },
+          {
+            "x": 26,
+            "y": 11
+          }
+        ]
+      },
+      "mastX": {
+        "1": [
+          5.2
+        ],
+        "2": [
+          20.8,
+          -12.48
+        ],
+        "3": [
+          27.04,
+          0,
+          -22.88
+        ]
+      },
+      "defaultConfig": {
+        "bow": [
+          null,
+          null
+        ],
+        "stern": [
+          null,
+          null
+        ],
+        "port": [
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light"
+        ],
+        "star": [
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light"
+        ],
+        "armor": "wood",
+        "rig": "square",
+        "sail": 1,
+        "masts": 3,
+        "rudder": "std",
+        "oars": false,
+        "ram": false,
+        "crew": 1,
+        "marines": 0
+      }
+    },
+    {
+      "id": "man_of_war",
+      "name": "Man-of-war \"Dəmir Qala\"",
+      "desc": "Hərbi linkor: ən çox yuva, ən ağır, ən yavaş.",
+      "L": 126,
+      "W": 38,
+      "maxMasts": 3,
+      "bow": 2,
+      "stern": 4,
+      "side": 12,
+      "cap": 72,
+      "hp": 210,
+      "spd": 106,
+      "turn": 0.62,
+      "rig": "square",
+      "hull": "#3a2a1e",
+      "deck": "#8a6a44",
+      "sail": "#f6f1e4",
+      "edge": "#cfc4a8",
+      "flag": "#b22222",
+      "stripe": "#d8a23a",
+      "imageSizePx": {
+        "w": 744,
+        "h": 385
+      },
+      "slots": {
+        "port": [
+          {
+            "x": -38.12,
+            "y": -18,
+            "px": 220,
+            "py": 121,
+            "rotationDeg": -90
+          },
+          {
+            "x": -31.19,
+            "y": -18,
+            "px": 247,
+            "py": 121,
+            "rotationDeg": -90
+          },
+          {
+            "x": -24.25,
+            "y": -18,
+            "px": 275,
+            "py": 121,
+            "rotationDeg": -90
+          },
+          {
+            "x": -17.32,
+            "y": -18,
+            "px": 303,
+            "py": 121,
+            "rotationDeg": -90
+          },
+          {
+            "x": -10.4,
+            "y": -18,
+            "px": 330,
+            "py": 121,
+            "rotationDeg": -90
+          },
+          {
+            "x": -3.47,
+            "y": -18,
+            "px": 358,
+            "py": 121,
+            "rotationDeg": -90
+          },
+          {
+            "x": 3.46,
+            "y": -18,
+            "px": 386,
+            "py": 121,
+            "rotationDeg": -90
+          },
+          {
+            "x": 10.4,
+            "y": -18,
+            "px": 414,
+            "py": 121,
+            "rotationDeg": -90
+          },
+          {
+            "x": 17.33,
+            "y": -18,
+            "px": 441,
+            "py": 121,
+            "rotationDeg": -90
+          },
+          {
+            "x": 24.25,
+            "y": -18,
+            "px": 469,
+            "py": 121,
+            "rotationDeg": -90
+          },
+          {
+            "x": 31.19,
+            "y": -18,
+            "px": 497,
+            "py": 121,
+            "rotationDeg": -90
+          },
+          {
+            "x": 38.12,
+            "y": -18,
+            "px": 524,
+            "py": 121,
+            "rotationDeg": -90
+          }
+        ],
+        "star": [
+          {
+            "x": -38.12,
+            "y": 18,
+            "px": 220,
+            "py": 265,
+            "rotationDeg": 90
+          },
+          {
+            "x": -31.19,
+            "y": 18,
+            "px": 247,
+            "py": 265,
+            "rotationDeg": 90
+          },
+          {
+            "x": -24.25,
+            "y": 18,
+            "px": 275,
+            "py": 265,
+            "rotationDeg": 90
+          },
+          {
+            "x": -17.32,
+            "y": 18,
+            "px": 303,
+            "py": 265,
+            "rotationDeg": 90
+          },
+          {
+            "x": -10.4,
+            "y": 18,
+            "px": 330,
+            "py": 265,
+            "rotationDeg": 90
+          },
+          {
+            "x": -3.47,
+            "y": 18,
+            "px": 358,
+            "py": 265,
+            "rotationDeg": 90
+          },
+          {
+            "x": 3.46,
+            "y": 18,
+            "px": 386,
+            "py": 265,
+            "rotationDeg": 90
+          },
+          {
+            "x": 10.4,
+            "y": 18,
+            "px": 414,
+            "py": 265,
+            "rotationDeg": 90
+          },
+          {
+            "x": 17.33,
+            "y": 18,
+            "px": 441,
+            "py": 265,
+            "rotationDeg": 90
+          },
+          {
+            "x": 24.25,
+            "y": 18,
+            "px": 469,
+            "py": 265,
+            "rotationDeg": 90
+          },
+          {
+            "x": 31.19,
+            "y": 18,
+            "px": 497,
+            "py": 265,
+            "rotationDeg": 90
+          },
+          {
+            "x": 38.12,
+            "y": 18,
+            "px": 524,
+            "py": 265,
+            "rotationDeg": 90
+          }
+        ],
+        "bow": [
+          {
+            "x": 60,
+            "y": -3.5,
+            "px": 612,
+            "py": 179,
+            "rotationDeg": 0
+          },
+          {
+            "x": 60,
+            "y": 3.5,
+            "px": 612,
+            "py": 207,
+            "rotationDeg": 0
+          }
+        ],
+        "stern": [
+          {
+            "x": -60,
+            "y": -10.5,
+            "px": 132,
+            "py": 151,
+            "rotationDeg": 180
+          },
+          {
+            "x": -60,
+            "y": -3.5,
+            "px": 132,
+            "py": 179,
+            "rotationDeg": 180
+          },
+          {
+            "x": -60,
+            "y": 3.5,
+            "px": 132,
+            "py": 207,
+            "rotationDeg": 180
+          },
+          {
+            "x": -60,
+            "y": 10.5,
+            "px": 132,
+            "py": 235,
+            "rotationDeg": 180
+          }
+        ]
+      },
+      "marinePositions": {
+        "6": [
+          {
+            "x": -25.2,
+            "y": -14
+          },
+          {
+            "x": -25.2,
+            "y": 14
+          },
+          {
+            "x": 0,
+            "y": -14
+          },
+          {
+            "x": 0,
+            "y": 14
+          },
+          {
+            "x": 25.2,
+            "y": -14
+          },
+          {
+            "x": 25.2,
+            "y": 14
+          }
+        ],
+        "12": [
+          {
+            "x": -31.5,
+            "y": -14
+          },
+          {
+            "x": -31.5,
+            "y": 14
+          },
+          {
+            "x": -18.9,
+            "y": -14
+          },
+          {
+            "x": -18.9,
+            "y": 14
+          },
+          {
+            "x": -6.3,
+            "y": -14
+          },
+          {
+            "x": -6.3,
+            "y": 14
+          },
+          {
+            "x": 6.3,
+            "y": -14
+          },
+          {
+            "x": 6.3,
+            "y": 14
+          },
+          {
+            "x": 18.9,
+            "y": -14
+          },
+          {
+            "x": 18.9,
+            "y": 14
+          },
+          {
+            "x": 31.5,
+            "y": -14
+          },
+          {
+            "x": 31.5,
+            "y": 14
+          }
+        ]
+      },
+      "mastX": {
+        "1": [
+          6.3
+        ],
+        "2": [
+          25.2,
+          -15.12
+        ],
+        "3": [
+          32.76,
+          0,
+          -27.72
+        ]
+      },
+      "defaultConfig": {
+        "bow": [
+          null,
+          null
+        ],
+        "stern": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "port": [
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light"
+        ],
+        "star": [
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light",
+          "light"
+        ],
+        "armor": "wood",
+        "rig": "square",
+        "sail": 1,
+        "masts": 3,
+        "rudder": "std",
+        "oars": false,
+        "ram": false,
+        "crew": 1,
+        "marines": 0
+      }
+    }
+  ],
+  "gunSprite": {
+    "sizePx": [
+      104,
+      56
+    ],
+    "pivotNormalized": [
+      0.15384615384615385,
+      0.5
+    ],
+    "note": "Lülə +X istiqamətinə baxır. Port: -90°, Starboard: +90°, Bow: 0°, Stern: 180°"
+  },
+  "fx": {
+    "frameSizePx": 64,
+    "sheets": [
+      "explosion_sheet_8f_64px.png",
+      "cannon_smoke_sheet_6f_64px.png",
+      "splash_sheet_6f_64px.png",
+      "greek_fire_sheet_6f_64px.png",
+      "muzzle_flash_sheet_3f_64px.png",
+      "foam_wake_sheet_4f_64px.png",
+      "wood_debris_sheet_4f_64px.png",
+      "burning_sheet_6f_64px.png"
+    ]
+  }
+}
